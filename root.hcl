@@ -28,7 +28,7 @@ generate "provider" {
 provider "aws" {
   region = "${local.aws_region}"
 
-  # Only these AWS Account IDs may be operated on by this template
+  # Only these AWS Account IDs may be operated on by this template. Edit for PR check
   allowed_account_ids = ["${local.account_id}"]
 }
 EOF
